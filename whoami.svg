@@ -48,11 +48,11 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 <g class="r" style="animation-delay:1.27s"><text class="i" x="425" y="164" fill="#5f92f7" font-weight="700">Company</text><text class="i" x="515" y="164" fill="#f4f7f9">SubBase</text></g>
 <g class="r" style="animation-delay:1.39s"><text class="i" x="425" y="192" fill="#ffc93d" font-weight="700">Degree</text><text class="i" x="515" y="192" fill="#f4f7f9">Software Engineering, UTFPR</text></g>
 <g class="r" style="animation-delay:1.51s"><text class="i" x="425" y="220" fill="#45b9b9" font-weight="700">From</text><text class="i" x="515" y="220" fill="#f4f7f9">Paraná, Brazil</text></g>
-<g class="r" style="animation-delay:1.63s"><text class="i" x="425" y="248" fill="#f2788f" font-weight="700">Layers</text><text class="i" x="515" y="248" fill="#f4f7f9">screen, server, database</text></g>
+<g class="r" style="animation-delay:1.63s"><text class="i" x="425" y="248" fill="#f2788f" font-weight="700">Code</text><text class="i" x="515" y="248" fill="#f4f7f9">Python, Swift, JavaScript</text></g>
 <g class="r" style="animation-delay:1.75s"><text class="i" x="425" y="276" fill="#9d84f0" font-weight="700">Built</text><text class="i" x="515" y="276" fill="#f4f7f9">receipt reader, Shoreline</text></g>
 <g class="r" style="animation-delay:1.87s"><text class="i" x="425" y="304" fill="#ff8a5c" font-weight="700">Interns</text><text class="i" x="515" y="304" fill="#f4f7f9">Lily (napping), Luna (hiding)</text></g>
 <g class="r" style="animation-delay:1.99s"><text class="i" x="425" y="332" fill="#5f92f7" font-weight="700">Beard</text><text class="i" x="515" y="332" fill="#f4f7f9">v6.0, fully grown</text></g>
 <g class="r" style="animation-delay:2.11s"><text class="i" x="425" y="360" fill="#ffc93d" font-weight="700">Site</text><text class="i" x="515" y="360" fill="#f4f7f9">ricardogontarz.github.io</text></g>
 <g class="r" style="animation-delay:2.4s"><rect x="425" y="392" width="30" height="18" rx="3" fill="#ff8a5c"/><rect x="459" y="392" width="30" height="18" rx="3" fill="#5f92f7"/><rect x="493" y="392" width="30" height="18" rx="3" fill="#ffc93d"/><rect x="527" y="392" width="30" height="18" rx="3" fill="#45b9b9"/><rect x="561" y="392" width="30" height="18" rx="3" fill="#f2788f"/><rect x="595" y="392" width="30" height="18" rx="3" fill="#9d84f0"/></g>
-<text class="i" x="425" y="444" fill="#45d99a">$</text><rect class="cur" x="445" y="429" width="9" height="19" fill="#fff"/>
+<text class="i" x="425" y="444" fill="#45d99a">$</text><text class="i" x="445" y="444" fill="#f4f7f9">pick a command below</text><rect class="cur" x="649" y="429" width="9" height="19" fill="#fff"/>
 </svg>
