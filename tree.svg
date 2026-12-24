@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 382" role="img" aria-label="A balanced search tree with 7 numbers on 3 levels. 70 was the last one in. Too heavy on one side, so the tree turned.">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+path{stroke:#8a5a3a;stroke-width:5;stroke-linecap:round;fill:none}
+.n circle{fill:#3f8a4e;stroke:#6cb36a;stroke-width:2}.n text{fill:#fff;font-weight:700;font-size:16px;text-anchor:middle}
+.last circle{fill:#d9420b;stroke:#ffc93d}.pop{animation:pop .5s .3s cubic-bezier(.3,1.5,.5,1) both;transform-box:fill-box;transform-origin:center}
+.old{opacity:0;animation:out .3s 2s both}.new{animation:in .5s 2.8s both}.n{animation:move .9s 2s cubic-bezier(.4,0,.2,1) both}
+@keyframes pop{from{transform:scale(0)}}@keyframes out{from{opacity:1}to{opacity:0}}@keyframes in{from{opacity:0}}@keyframes move{from{transform:translateY(var(--from,0px))}}
+.m4{--from:-66px}.m5{--from:66px}.m6{--from:66px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="860" height="382" rx="14" fill="#14202b"/>
+<text x="28" y="40" fill="#fff" font-size="18" font-weight="700">tree #1</text>
+<text x="28" y="66" fill="#9fb0bd" font-size="15">7 numbers. Any of them is found in 3 steps or fewer.</text>
+<g class="old"><path d="M207.1 184L95.7 250"/><path d="M430.0 118L207.1 184"/><path d="M207.1 184L318.6 250"/><path d="M430.0 118L541.4 184"/><path d="M541.4 184L652.9 250"/><path d="M652.9 250L764.3 316"/></g><g class="new"><path d="M207.1 184L95.7 250"/><path d="M430.0 118L207.1 184"/><path d="M207.1 184L318.6 250"/><path d="M652.9 184L541.4 250"/><path d="M430.0 118L652.9 184"/><path d="M652.9 184L764.3 250"/></g>
+<g transform="translate(95.7 250)"><g class="n m0"><g><circle r="19"/><text y="6">10</text></g></g></g>
+<g transform="translate(207.1 184)"><g class="n m1"><g><circle r="19"/><text y="6">20</text></g></g></g>
+<g transform="translate(318.6 250)"><g class="n m2"><g><circle r="19"/><text y="6">30</text></g></g></g>
+<g transform="translate(430.0 118)"><g class="n m3"><g><circle r="19"/><text y="6">40</text></g></g></g>
+<g transform="translate(541.4 250)"><g class="n m4"><g><circle r="19"/><text y="6">50</text></g></g></g>
+<g transform="translate(652.9 184)"><g class="n m5"><g><circle r="19"/><text y="6">60</text></g></g></g>
+<g transform="translate(764.3 250)"><g class="n m6 last"><g class="pop"><circle r="19"/><text y="6">70</text></g></g></g>
+<text x="28" y="364" fill="#ffc93d" font-size="15">70 was the last one in. Too heavy on one side, so the tree turned.</text>
+</svg>

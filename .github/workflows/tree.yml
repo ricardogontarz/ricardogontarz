@@ -1,0 +1,39 @@
+name: Grow the tree
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+# One at a time. Each run handles every open request, so none is lost if several arrive together
+concurrency:
+  group: tree
+jobs:
+  grow:
+    if: startsWith(github.event.issue.title, 'add ') || startsWith(github.event.issue.title, 'Add ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - run: node --test
+      - name: Add the numbers
+        run: |
+          gh issue list --state open --limit 100 --json number,title > issues.json
+          node play.mjs issues.json
+      - name: Save the tree
+        run: |
+          git add tree.json tree.svg README.md
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Grow the tree'
+          git push
+      - name: Answer
+        run: |
+          jq -c '.[]' replies.json | while read -r r; do
+            gh issue close "$(jq -r .number <<< "$r")" --comment "$(jq -r .reply <<< "$r")"
+          done

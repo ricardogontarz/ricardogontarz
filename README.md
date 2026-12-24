@@ -1,47 +1,56 @@
-<a href="https://ricardogontarz.github.io">
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="img/ride-still.webp">
-<img src="img/ride.webp" width="100%" alt="A ride up a 3D building that tells Ricardo Gontarz's story: university, data entry, software engineer, mid level, graduation and his office, from day to night.">
-</picture>
-</a>
+<img src="whoami.svg" width="100%" alt="A portrait of Ricardo in ASCII art: dark hair, rectangular glasses and a red beard. Next to it: software engineer, mid level, at SubBase. Software Engineering degree from UTFPR. From Paraná, Brazil. Works on the screen, the server and the database. Built a receipt reader and Shoreline. Interns: Lily and Luna, two cats.">
 
 # Hi, I'm Ricardo 👋
 
-I'm a software engineer from Paraná, Brazil. I started in data entry at SubBase, typing the information by hand. Then I moved to engineering, and now I work on the screen, the server and the database. I graduated in Software Engineering at UTFPR in 2026.
+I'm a software engineer from Paraná, Brazil. I work on every layer: the screen, the server and the database.
 
-I turned that story into a building you can walk through. **[Come in and play with it →](https://ricardogontarz.github.io)**
+My story is also a 3D building you can walk through: **[ricardogontarz.github.io](https://ricardogontarz.github.io)**
 
-## Pick a floor
+<a href="https://ricardogontarz.github.io"><img src="career.svg" width="100%" alt="A terminal showing git log. Two branches, work and degree, start with Software Engineering at UTFPR in 2022. On work: data entry at SubBase, then software engineer, then mid level. On degree: a thesis about an AI that reads receipts. They merge in 2026, when Ricardo graduates."></a>
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://ricardogontarz.github.io/#floor-6"><img src="img/floor-6.webp" width="100%" alt="An office with a laptop, a scanner, a plant shaped like a search tree and two cats"></a><br><b>6. My office</b><br>My projects run here. Answer the phone if it rings.</td>
-<td width="50%" valign="top"><a href="https://ricardogontarz.github.io/#floor-5"><img src="img/floor-5.webp" width="100%" alt="Ricardo in a graduation gown beside a giant cap"></a><br><b>5. Graduated</b><br>Pick an AI model and see how much it improves.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://ricardogontarz.github.io/#floor-4"><img src="img/floor-4.webp" width="100%" alt="A conveyor belt with two checking gates"></a><br><b>4. Mid level</b><br>Try to release a change without testing it.</td>
-<td width="50%" valign="top"><a href="https://ricardogontarz.github.io/#floor-3"><img src="img/floor-3.webp" width="100%" alt="A screen, a server and a database joined together"></a><br><b>3. Software engineer</b><br>Switch on the screen, the server and the database.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://ricardogontarz.github.io/#floor-2"><img src="img/floor-2.webp" width="100%" alt="A desk with a pile of papers"></a><br><b>2. Data entry</b><br>Type the numbers and watch the pile move.</td>
-<td width="50%" valign="top"><a href="https://ricardogontarz.github.io/#floor-1"><img src="img/floor-1.webp" width="100%" alt="A classroom with coloured columns out of order"></a><br><b>1. University</b><br>Put the columns in order.</td>
-</tr>
-</table>
+## Grow this tree
 
-🐈 Luna the cat is hiding on all six floors. Find her everywhere and she gets promoted.
+Pick a number. GitHub runs [my code](tree.mjs), puts it on the tree and draws this page again.
+
+<!-- tree -->
+<img src="tree.svg?v=0" width="100%" alt="The balanced tree right now, holding 10, 20, 30, 40, 50, 60, 70">
+
+**Add a number:** [`1`](https://github.com/ricardogontarz/ricardogontarz/issues/new?title=add+1&body=Just%20press%20Create.%20The%20tree%20updates%20in%20about%20a%20minute.%20You%20can%20change%20the%20number%20in%20the%20title%20to%20any%20from%201%20to%2099.) [`16`](https://github.com/ricardogontarz/ricardogontarz/issues/new?title=add+16&body=Just%20press%20Create.%20The%20tree%20updates%20in%20about%20a%20minute.%20You%20can%20change%20the%20number%20in%20the%20title%20to%20any%20from%201%20to%2099.) [`33`](https://github.com/ricardogontarz/ricardogontarz/issues/new?title=add+33&body=Just%20press%20Create.%20The%20tree%20updates%20in%20about%20a%20minute.%20You%20can%20change%20the%20number%20in%20the%20title%20to%20any%20from%201%20to%2099.) [`48`](https://github.com/ricardogontarz/ricardogontarz/issues/new?title=add+48&body=Just%20press%20Create.%20The%20tree%20updates%20in%20about%20a%20minute.%20You%20can%20change%20the%20number%20in%20the%20title%20to%20any%20from%201%20to%2099.) [`53`](https://github.com/ricardogontarz/ricardogontarz/issues/new?title=add+53&body=Just%20press%20Create.%20The%20tree%20updates%20in%20about%20a%20minute.%20You%20can%20change%20the%20number%20in%20the%20title%20to%20any%20from%201%20to%2099.) [`68`](https://github.com/ricardogontarz/ricardogontarz/issues/new?title=add+68&body=Just%20press%20Create.%20The%20tree%20updates%20in%20about%20a%20minute.%20You%20can%20change%20the%20number%20in%20the%20title%20to%20any%20from%201%20to%2099.) [`84`](https://github.com/ricardogontarz/ricardogontarz/issues/new?title=add+84&body=Just%20press%20Create.%20The%20tree%20updates%20in%20about%20a%20minute.%20You%20can%20change%20the%20number%20in%20the%20title%20to%20any%20from%201%20to%2099.) [`98`](https://github.com/ricardogontarz/ricardogontarz/issues/new?title=add+98&body=Just%20press%20Create.%20The%20tree%20updates%20in%20about%20a%20minute.%20You%20can%20change%20the%20number%20in%20the%20title%20to%20any%20from%201%20to%2099.)
+
+<sub>0 numbers added so far. A tree is full at 19, then a new one is planted.</sub>
+<!-- /tree -->
+
+A plain search tree gets slow when it leans to one side. This one checks itself after every number and turns until it is balanced:
+
+```js
+const balance = n => {
+  measure(n)
+  if (lean(n) > 1) {
+    if (lean(n.left) < 0) n.left = turnLeft(n.left)
+    return turnRight(n)
+  }
+  if (lean(n) < -1) {
+    if (lean(n.right) > 0) n.right = turnRight(n.right)
+    return turnLeft(n)
+  }
+  return n
+}
+```
 
 ## What I've built
 
-**[Receipt reader](https://github.com/ricardogontarz/TCC)** · Python<br>
-My thesis. An AI tool that reads scanned receipts and learns from the ones a person has already checked. I tested three AI models on 347 receipts. With checked examples, the best one got every field right on 53 of every 100, up from 38.
+| | |
+|---|---|
+| **[Receipt reader](https://github.com/ricardogontarz/TCC)**<br>`Python` | My thesis: an AI tool that reads scanned receipts and learns from the ones a person has already checked. With checked examples, the best of three models got every field right on 53 of every 100 receipts, up from 38. |
+| **[Shoreline](https://github.com/ricardogontarz/shoreline-releases/releases/latest)**<br>`Swift` | A Mac app that turns the edges of the trackpad into controls and shows what is happening in an island at the top of the screen. |
+| **[The building](https://github.com/ricardogontarz/ricardogontarz.github.io)**<br>`JavaScript` `Three.js` | My portfolio. Six floors, a game on each one and a cat hiding everywhere. No build step. |
 
-**[Shoreline](https://github.com/ricardogontarz/shoreline-releases/releases/latest)** · Swift<br>
-A Mac app that turns the edges of the trackpad into controls and shows what is happening in an island at the top of the screen.
-
-**[This building](https://github.com/ricardogontarz/ricardogontarz.github.io)** · JavaScript, Three.js<br>
-Plain HTML, CSS and JavaScript with no build step. It works in English and Portuguese, on phones, without 3D and with reduced motion.
-
-## Say hello
+<a href="https://ricardogontarz.github.io">
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="img/ride-still.webp">
+<img src="img/ride.webp" width="100%" alt="A ride up the 3D building, one floor for each part of the story, from day to night.">
+</picture>
+</a>
 
 [LinkedIn](https://www.linkedin.com/in/ricardo-gontarz-b3192b225/) · [Portfolio](https://ricardogontarz.github.io) · [The 30-second version](https://ricardogontarz.github.io/#short)
 
@@ -49,14 +58,10 @@ Plain HTML, CSS and JavaScript with no build step. It works in English and Portu
 <summary>🇧🇷 Em português</summary>
 <br>
 
-Oi, eu sou o Ricardo, engenheiro de software do Paraná. Comecei na SubBase na entrada de dados, digitando as informações à mão. Depois passei para a engenharia, e hoje trabalho na tela, no servidor e no banco de dados. Me formei em Engenharia de Software na UTFPR em 2026.
+Oi, eu sou o Ricardo, engenheiro de software do Paraná. Trabalho em todas as camadas: a tela, o servidor e o banco de dados.
 
-Transformei essa história em um prédio que você pode visitar, andar por andar: **[entre e brinque](https://ricardogontarz.github.io)**. O site abre em português se o seu navegador estiver em português.
+Minha história também é um prédio em 3D que você pode visitar: **[ricardogontarz.github.io](https://ricardogontarz.github.io)**
 
-- **[Leitor de recibos](https://github.com/ricardogontarz/TCC):** meu TCC, uma ferramenta de IA que lê recibos escaneados e aprende com os que uma pessoa já conferiu.
-- **[Shoreline](https://github.com/ricardogontarz/shoreline-releases/releases/latest):** um app para Mac que transforma as bordas do trackpad em controles.
-- **[Este prédio](https://github.com/ricardogontarz/ricardogontarz.github.io):** HTML, CSS e JavaScript puros, com Three.js.
-
-A gata Luna está escondida nos seis andares. Você consegue achar?
+**Faça a árvore crescer:** escolha um número lá em cima e clique em *Create*. O GitHub roda o meu código, coloca o número na árvore e desenha a página de novo. Quando ela pende para um lado, gira até se equilibrar.
 
 </details>
